@@ -1,0 +1,16 @@
+{
+  "camposDeAnuncios": ["adPlacements", "playerAds", "adSlots", "adBreakHeartbeatParams"],
+  "contenedores": ["playerResponse"],
+  "reproductorConAnuncio": "#movie_player.ad-showing",
+  "botonesOmitir": [".ytp-ad-skip-button", ".ytp-ad-skip-button-modern", ".ytp-skip-ad-button"],
+  "revisarCadaMs": 300,
+  "peticiones": {
+    "dominios": ["doubleclick.net", "googlesyndication.com", "googleadservices.com"],
+    "rutasDeYoutube": ["/pagead/", "/api/stats/ads"]
+  },
+  "controles": {
+    "reproducir": "ytmusic-player-bar #play-pause-button",
+    "siguiente": "ytmusic-player-bar .next-button",
+    "anterior": "ytmusic-player-bar .previous-button"
+  }
+}
